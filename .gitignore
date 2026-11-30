@@ -1,0 +1,15 @@
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Archivos temporales y pruebas locales
+scratch/
+
+# Salidas generadas en ejecución (opcional)
+informe_rcp.png
+informe_rcp.txt
+
